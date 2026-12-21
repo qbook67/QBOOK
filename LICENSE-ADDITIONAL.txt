@@ -1,0 +1,40 @@
+Additional terms for QBOOK, under section 7 of the GNU General Public
+License version 3
+=======================================================================
+
+QBOOK is distributed under the GNU General Public License version 3 or
+later; see the file LICENSE (COPYING.TXT in the DOS release).  The
+following additional terms apply to QBOOK and to every work based on
+it, as permitted by section 7 of that licence.  They take away none of
+the freedom the licence grants you to run, study, modify and
+redistribute the software.
+
+  1. Misrepresenting the origin of this software is prohibited
+     (section 7(c)).
+
+  2. A modified version must be marked, in reasonable ways, as
+     different from the original (section 7(c)).  In particular it must
+     not be named "QBOOK", and must not use the names QBOOK, QBSEAL or
+     qbook.py in a way that suggests it is the original or is endorsed
+     by the original author.  Give it a name of its own, and say in its
+     documentation what it was derived from.
+
+  3. The author attribution and the security notices in README.TXT must
+     be preserved (section 7(b)).
+
+
+Why these terms exist
+---------------------
+QBOOK's defence against a tampered copy is that it can tell you whether
+the program you are running is the one that was published: QBOOK.EXE
+carries a seal over its own image, checks it before every command that
+touches keys, and its SHA-384 is published with the release.
+
+A modified build still calling itself QBOOK would make that check
+meaningless.  Someone comparing hashes would find a mismatch and have no
+way to tell an improvement from an attack, which is the one question the
+seal exists to answer.
+
+These terms are here to keep that signal honest.  They are not here to
+discourage you from modifying QBOOK.  Please do: fork it, fix it,
+publish it, and call it something else.
